@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=BankSystem
+comment1.params=accNo\ name\ balance
+comment1.target=BankAccount(int,\ java.lang.String,\ double)
+comment2.params=amt
+comment2.target=void\ deposit(double)
+comment3.params=amt
+comment3.target=boolean\ withdraw(double)
+comment4.params=
+comment4.target=double\ getBalance()
+comment5.params=args
+comment5.target=void\ main(java.lang.String[])
+numComments=6
